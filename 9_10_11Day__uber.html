@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="uber9.css" />
+</head>
+
+<body>
+    <!-- nav bar -->
+    <div class="nav">
+        <div class="left">
+            <h2>Uber</h2>
+            <ul>
+                <li><a href="http://" target="_blank" rel="noopener noreferrer">Ride</a></li>
+                <li><a href="http://" target="_blank" rel="noopener noreferrer">Drive</a></li>
+                <li><a href="http://" target="_blank" rel="noopener noreferrer">Business</a></li>
+                <li>
+                    <label for="about">About</label>
+                    <select name="Policy" id="Policy"
+                        style="position: absolute; color: white; background-color: black;border-color: black;"></select>
+                </li>
+            </ul>
+        </div>
+        <div class="right">
+            <ul>
+                <li><i class="fa-solid fa-globe"></i> <a href="http://" target="_blank" rel="noopener noreferrer">EN</a>
+                </li>
+                <li><a href="http://" target="_blank" rel="noopener noreferrer">Help</a></li>
+                <li><button id="l-btn">Login</button></li>
+                <li><button class="s-btn">Sign up</button></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="main">
+        <div class="form">
+            <p><i class="fa-solid fa-location-dot"></i> <span>Vododara, IN </span><a href="#"
+                    style="color: black; font-weight: 400;">Change city</a></p>
+            <h1>Go anywhere with<br> Uber</h1>
+            <div class="input">
+                <input type="text" name="pickup" id="pickup" placeholder="Pickup location" class="input-box"><br>
+                <input type="text" name="drop" id="drop" placeholder="Drop location" class="input-box">
+                <div class="sub-input">
+                    <div style="margin-right: 4%;">
+                        <label for="date">Date</label>
+                        <input type="date" name="date" id="date" class="input-box">
+                    </div>
+                    <div style="width: 200px;">
+                        <label for="time">Time</label>
+                        <input type="time" name="time" id="time" class="input-box">
+                    </div>
+                </div>
+                <button id="s-button">See prices</button>&nbsp;<span><a href=""
+                        style="color: black; font-family:Arial,sans-serif; ">Log in to see your recent
+                        activity</a></span>
+            </div>
+        </div>
+        <div class="img">
+            <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=1344/height=896/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy9hM2NmODU2NC1lMmE2LTQxOGMtYjliMC02NWRkMjg1YzEwMGIuanBn"
+                alt="Hero">
+        </div>
+    </div>
+
+    <!-- Suggestions -->
+    <div class="main" id="Suggestions">
+        <h1 style="width: 100%; margin-bottom: 20px;">Suggestions</h1>
+        <div class="card">
+            <div class="left">
+                <h4>Ride</h4>
+                <small>Go anywhere with uber. Request a ride, hop in, and go.</small><br>
+                <button class="s-btn">Details</button>
+            </div>
+            <div class="right">
+                <img src="https://mobile-content.uber.com/launch-experience/top_bar_rides_3d.png" alt="img1">
+            </div>
+        </div>
+        <div class="card">
+            <div class="left">
+                <h4>Reserve</h4>
+                <small>reserved your ride in advanced so you can relax on the day of your trip.</small><br>
+                <button class="s-btn">Details</button>
+            </div>
+            <div class="right">
+                <img src="https://mobile-content.uber.com/uber_reserve/reserve_clock.png" alt="img1">
+            </div>
+        </div>
+        <div class="card">
+            <div class="left">
+                <h3>Intercity</h3>
+                <small>Go conveninent, affordable outstation cabs any time at your door.</small><br>
+                <button class="s-btn">Details</button>
+            </div>
+            <div class="right">
+                <img src="https://mobile-content.uber.com/launch-experience/intercity.png" alt="img1">
+            </div>
+        </div>
+        <div class="card">
+            <div class="left">
+                <h3>Rental</h3>
+                <small>request a trip for a block of time and make multiple stops.</small><br>
+                <button class="s-btn">Details</button>
+            </div>
+            <div class="right">
+                <img src="https://mobile-content.uber.com/launch-experience/Hourly2021.png" alt="img1">
+            </div>
+        </div>
+    </div>
+
+    <!-- plan for later -->
+    <div class="plan">
+        <div>
+
+        </div>
+
+    </div>
+    <!-- login -->
+    <div class="log-create">
+        <div class="left">
+            <h1>Log in to see your account <br>details</h1>
+            <p>View past trips, tailored suggestions, support resources, and more.</p>
+            <button id="l-button">Log in to your account</button>
+            <a href="" style="color: black;padding-left:10px;">Create
+                an
+                account</a>
+        </div>
+        <div class="right">
+            <img src="https://tb-static.uber.com/prod/udam-assets/850e6b6d-a29e-4960-bcab-46de99547d24.svg" alt="">
+        </div>
+    </div>
+    <!-- drive -->
+    <div class="log-create">
+        <div class="right">
+            <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=558/height=558/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy85NjRkZDNkMS05NGU3LTQ4MWUtYjI4Yy0wOGQ1OTM1M2I5ZTAucG5n"
+                alt="" style="border-radius: 15px;">
+        </div>
+        <div class="left">
+            <h1>Drive when you want, make<br>what you need</h1>
+            <p>Make money on your schedule with deliveries or rides—or both. You can use your own car or choose a rental
+                through Uber.</p>
+            <button id="l-button">Get Started</button>
+            <a href="" style="color: black; padding-left: 10px;">Already
+                have an account? Sign in
+            </a>
+        </div>
+    </div>
+    <!-- bussiness -->
+    <div class="log-create">
+        <div class="left">
+            <h1>The Uber you know,<br>reimagined for business</h1>
+            <p>Uber for Business is a platform for managing global rides and meals, and local deliveries, for companies
+                of any size.</p>
+            <button id="l-button">Get Started</button>
+            <a href="" style="color: black;padding-left: 10px;">Check
+                out our solutions</a>
+        </div>
+        <div class="right">
+            <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=558/height=558/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy83NmJhZjFlYS0zODVhLTQwOGMtODQ2Yi01OTIxMTA4NjE5NmMucG5n"
+                alt="">
+        </div>
+    </div>
+    <!-- earn money -->
+    <div class="log-create">
+        <div class="right">
+            <img src="https://cn-geo1.uber.com/image-proc/crop/resizecrop/udam/format=auto/width=558/height=558/srcb64=aHR0cHM6Ly90Yi1zdGF0aWMudWJlci5jb20vcHJvZC91ZGFtLWFzc2V0cy8xODM0ZTZmZC0zM2UzLTRjOTUtYWQ3YS1mNDg0YThjODEyZDcuanBn"
+                alt="" style="border-radius: 15px;">
+        </div>
+        <div class="left">
+            <h1>Make money by renting out<br>your car</h1>
+            <p>Connect with thousands of drivers and earn more per week with Uber’s free fleet management tools.</p>
+            <button id="l-button">Get Started</button>
+        </div>
+    </div>
+
+    <div class="scan">
+        <div>
+            <h1>It's easier to book now</h1>
+        </div>
+        <div class="table">
+            <div class="left">
+                <div><img src="poppay.jpg" height="150px" width="150px" alt=""></div>
+                <div class="theory">
+                    <h2>Scan to pay</h2>
+
+                </div>
+                <div class="arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+            </div>
+            <div class="right">
+                <div><img src="gpay.jpg " height="`150px" width="150px" alt=""></div>
+                <div class="theory">
+                    <h2>Scan to pay</h2>
+
+                </div>
+                <div class="arrow">
+                    <i class="fa-solid fa-arrow-right"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="info">
+        <div>
+            <h1>Uber</h1> <br>
+        <h3>For customer support</h3> <br>
+            <h3>Contact No: +918208749489 <br> <br>Email id: sandeepsah08642@gmail.com</h3>
+        </div>
+    </div>
+
+    <div style="margin-bottom: 0px;"></div>
+
+
+    <script src="https://kit.fontawesome.com/0e3b76317a.js" crossorigin="anonymous"></script>
+</body>
+
+</html>

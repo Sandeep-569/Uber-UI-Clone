@@ -1,0 +1,249 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Helvetica, sans-serif;
+}
+
+/* Nav Bar */
+
+.nav {
+    background-color: black;
+    height: 64px;
+    width: 100%;
+    margin: none;
+    display: flex;
+    color: white;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+}
+
+.nav div {
+    display: flex;
+    padding: 20px;
+    align-items: center;
+    margin-left: 13%;
+}
+
+.nav .right {
+    width: 100%;
+    margin-left: 40%;
+}
+
+.nav .left {
+    margin-left: 7%;
+}
+
+.nav .left h2 {
+    font-weight: 500;
+}
+
+
+.nav div ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin-left: 10%;
+    align-items: center;
+}
+
+.nav div ul a {
+    text-decoration: none;
+    color: white;
+}    
+
+.nav div ul #l-btn {
+    background-color: black;
+    padding: 10px 0px;
+    border-radius: 50px;
+    font-weight: 600;
+    color: white;
+    border: none;
+}
+
+.s-btn {
+    background-color: white;
+    padding: 10px 15px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+}
+
+
+/* Hero Section */
+.main {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding: 4%;
+    gap: 11%;
+}
+
+.main img {
+    width: 600px;
+}
+
+.main .form h1 {
+    font-size: 50px;
+    margin: 20px 0px;
+}
+
+.input-box {
+    background-color: rgba(128, 128, 128, 0.08);
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: medium;
+}
+
+.form .input input {
+    width: 95%;
+    margin-bottom: 15px;
+}
+
+.form .input .sub-input {
+    width: 100%;
+    margin-bottom: 15px;
+    display: flex;
+}
+
+#s-button {
+    width: 120px;
+    background-color: black;
+    padding: 15px 0px;
+    color: white;
+    font-size: medium;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-right: 20px;
+}
+
+
+/* Suggestions */
+#Suggestions {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0 160px;
+    gap: 20px;
+}
+
+.main .card {
+    background-color: rgba(128, 128, 128, 0.08);
+    width: 30%;
+    height: 250px;
+    display: flex;
+    padding: 15px;
+    border-radius: 7px;
+
+}
+
+.main .card img {
+    width: 100px;
+    height: fit-content;
+}
+
+.main .card .left small {
+    display: block;
+    margin: 15px 0px;
+}
+
+.log-create {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding: 4%;
+    gap: 11%;
+}
+
+.log-create .left {
+    width: 35%;
+}
+
+.log-create h1 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.log-create p {
+    width: 90%;
+    padding: 30px 0;
+    font-weight: normal;
+}
+
+.log-create #l-button {
+    background-color: black;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-weight: 500;
+    color: white;
+    border: none;
+    font-size: 20px;
+    margin-top: 12px;
+}
+
+
+.scan {
+    background-color: rgba(128, 128, 128, 0.08);
+    height: 400px;
+}
+
+.scan h1 {
+    padding: 60px 0px 30px 180px;
+}
+
+.scan .table {
+    display: flex;
+    width: 80%;
+    padding: 10px 20px 40px 180px;
+    gap: 7%;
+
+}
+
+.scan .left {
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    padding: 30px 50px;
+
+
+}
+
+.scan .right {
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    padding: 30px 50px;
+    padding-right: 20px;
+}
+
+.scan .left .theory {
+    width: 250px;
+    align-content: center;
+    padding-left: 20px;
+}
+
+.scan .right .theory {
+    width: 250px;
+    align-content: center;
+    padding-left: 20px;
+}
+
+.scan .arrow {
+    align-content: center;
+    padding-right: 20px;
+    font-weight: 800;
+}
+.info{
+    background-color: black;
+    color: white;
+    padding: 80px 40px;
+    font-size: 20px;
+}
+
+@media (max-width:500px) {
+    .nav{
+        width: 34.4%;
+    }
+    
+}
